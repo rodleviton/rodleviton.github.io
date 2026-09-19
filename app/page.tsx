@@ -14,7 +14,6 @@ import { projectsData } from "@/data/projects";
 import { SocialEntry } from "@/components/social/social-entry";
 import { socialData } from "@/data/social";
 import { SkillHoverProvider } from "@/contexts/skill-hover-context";
-import { ExplodedView } from "@/components/system/exploded-view";
 
 export default function Home() {
   return (
@@ -56,8 +55,6 @@ export default function Home() {
             />
           ))}
         </SectionContainer>
-
-        <ExplodedView />
 
         <SectionContainer id="work">
           <SectionHeader title="Selected Work" />
