@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { OPEN_EVENT } from "@/components/terminal/command-terminal";
-import { AccentHandle } from "@/components/system/accent-handle";
 
 const TIME_ZONE = "Australia/Sydney";
 
@@ -46,7 +45,7 @@ export function SiteFooter() {
       <div className="flex flex-col gap-3 pt-6 sm:flex-row sm:items-center sm:justify-between dotted-line dotted-line-horizontal relative">
         <div className="flex items-center gap-4">
           <span className="flex items-center gap-2">
-            <AccentHandle />
+            <span aria-hidden="true" className="block size-1.5 bg-accent" />
             <span className="text-2xs font-heading uppercase tracking-widest text-foreground-muted">
               Rod Leviton
             </span>

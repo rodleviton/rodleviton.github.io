@@ -1,7 +1,3 @@
-"use client";
-
-import { AccentHandle } from "@/components/system/accent-handle";
-
 interface ProjectStatusProps {
   /** Measured state of the project, e.g. "Shipped" or "Engine complete, unreleased". */
   status: string;
@@ -17,7 +13,7 @@ export function ProjectStatus({ status, detail }: ProjectStatusProps) {
   return (
     <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
       <span className="flex items-center gap-2">
-        <AccentHandle />
+        <span aria-hidden="true" className="block size-1.5 bg-accent" />
         <span className="text-2xs font-heading font-semibold uppercase tracking-widest text-accent">
           {status}
         </span>
