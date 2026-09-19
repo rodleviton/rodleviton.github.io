@@ -4,6 +4,7 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/theme/theme-provider";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { CommandTerminal } from "@/components/terminal/command-terminal";
+import { TokenProvider } from "@/components/system/token-context";
 
 const description =
   "Front-end architect in the Blue Mountains, Australia. Twenty years building interfaces, design systems and products.";
@@ -54,9 +55,11 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          {children}
-          <SiteFooter />
-          <CommandTerminal />
+          <TokenProvider>
+            {children}
+            <SiteFooter />
+            <CommandTerminal />
+          </TokenProvider>
         </ThemeProvider>
       </body>
     </html>

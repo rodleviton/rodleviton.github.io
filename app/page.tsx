@@ -14,6 +14,7 @@ import { projectsData } from "@/data/projects";
 import { SocialEntry } from "@/components/social/social-entry";
 import { socialData } from "@/data/social";
 import { SkillHoverProvider } from "@/contexts/skill-hover-context";
+import { Instrument } from "@/components/system/instrument";
 
 export default function Home() {
   return (
@@ -26,6 +27,9 @@ export default function Home() {
         locationHref={profileData.location.mapUrl}
         location={profileData.location.text}
       />
+      <section className="container flex min-h-[78vh] flex-col items-center justify-center gap-10 py-10">
+        <Instrument />
+      </section>
       <main className="flex-1">
         <SectionContainer id="introduction">
           <SectionHeader title="Introduction" />
